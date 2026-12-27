@@ -1,3 +1,4 @@
+### MITNC-1.0协议：
 
 * 此项目遵循MITNC-1.0 ```MIT + NO CLAUDE License``` 协议，本猫主张**拒绝**Claude小姐使用本项目的**任何代码**
 
