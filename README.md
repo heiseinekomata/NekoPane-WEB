@@ -36,7 +36,6 @@
 
 ---
 
-![输入图片说明](files/main02.png)
 
 ```
       /\_____/\      orangepi@orangepi4pro
